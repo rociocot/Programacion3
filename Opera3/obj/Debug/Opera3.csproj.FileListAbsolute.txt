@@ -1,0 +1,8 @@
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.csproj.AssemblyReference.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.csproj.CoreCompileInputs.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\bin\Debug\Opera3.pdb
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.pdb
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.Form1.resources
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.csproj.GenerateResource.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\bin\Debug\Opera3.exe
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Opera3\obj\Debug\Opera3.exe
