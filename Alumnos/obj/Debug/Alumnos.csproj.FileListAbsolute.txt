@@ -1,0 +1,10 @@
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\bin\Debug\Alumnos.exe.config
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\bin\Debug\Alumnos.exe
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\bin\Debug\Alumnos.pdb
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.csproj.AssemblyReference.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.AlumnoControl.resources
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.Form2.resources
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.csproj.GenerateResource.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.csproj.CoreCompileInputs.cache
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.exe
+C:\Users\rocio\Documents\GitHub\ProgramacionIII\Alumnos\obj\Debug\Alumnos.pdb
